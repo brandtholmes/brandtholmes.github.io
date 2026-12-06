@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brandt Holmes: products, developer docs, and AI agent systems</title>
+<meta name="description" content="Brandt Holmes makes complex technology usable: products, developer docs, launches, and AI agent systems.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/Literata-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SchibstedGrotesk-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f7f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a24" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="name" href="/">Brandt Holmes</a>
+    <nav aria-label="Site">
+      <a href="#evidence">Evidence</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <h1>I make complex technology usable: products, developer docs, launches, and AI agent systems.</h1>
+      <p class="role">Product Manager and Product Marketing Manager at Chia Network. I maintain the developer documentation, host most of Chia's livestreams, and build the agents that keep the docs accurate.</p>
+    </div>
+    <figure class="diff" aria-labelledby="diff-cap">
+      <div class="file">docs/cli/deploy.md</div>
+      <div class="lines">
+        <div class="ln ctx"><span class="m"> </span><span class="t">## Flags</span></div>
+        <div class="ln del"><span class="m" aria-hidden="true">−</span><span class="t"><span class="sr">Removed: </span>--force   Skip the confirmation prompt.</span></div>
+        <div class="ln add"><span class="m" aria-hidden="true">+</span><span class="t"><span class="sr">Added: </span>--yes     Skip the confirmation prompt.</span></div>
+      </div>
+      <ul class="checks">
+        <li>Command run against the current release</li>
+        <li>Merged after human review</li>
+      </ul>
+      <figcaption id="diff-cap">An illustration with a made-up tool: a flag was renamed in the code, the agent catches the stale docs, and a person approves the fix.</figcaption>
+    </figure>
+  </div>
+
+  <section id="evidence" aria-labelledby="evidence-h">
+    <div class="wrap">
+      <h2 id="evidence-h">Evidence</h2>
+      <p class="lede">Figures link to public evidence where it exists, or to the case study behind them.</p>
+      <dl class="ledger">
+        <dt>272</dt>
+        <dd>Merged pull requests to Chia Network's public repositories, including 204 to the developer documentation and 22 to the Chialisp site.
+          <a class="src" href="https://github.com/search?q=org%3AChia-Network+author%3Abrandtholmes+is%3Apr+is%3Amerged&amp;type=pullrequests">See all 272 merged pull requests</a></dd>
+        <dt>About 2 weeks to a couple of hours</dt>
+        <dd>Documentation review time after I built a multi-agent system that runs the docs' code examples and compares the output with what the docs say.
+          <a class="src" href="/work/docs-verification.html">Read how the documentation checks work</a></dd>
+        <dt>100,000+</dt>
+        <dd>Peak users of the Chia reference client, which I have supported as its sole support agent since September 2023.</dd>
+        <dt>10 Tech Talks</dt>
+        <dd>Livestreams with BitTorrent creator Bram Cohen, part of the Chia livestreams I have hosted since December 2023.
+          <a class="src" href="https://www.youtube.com/@Chia-Network">Watch on Chia Network's YouTube channel</a></dd>
+        <dt>2 standards</dt>
+        <dd>Chia Improvement Proposals I authored: CHIP-15 for NFT metadata and CHIP-21 for the Fusion NFT puzzle, now at Final status.
+          <a class="src" href="https://github.com/Chia-Network/chips/blob/main/CHIPs/chip-0015.md">Read CHIP-15</a>
+          <a class="src" href="https://github.com/Chia-Network/chips/blob/main/CHIPs/chip-0021.md">Read CHIP-21</a></dd>
+        <dt>300 attendees</dt>
+        <dd>Hosted without incident in the virtual venue I designed and built for Chia's 3rd mainnet anniversary.
+          <a class="src" href="/work/community.html">Read about the virtual venue</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">Work</h2>
+      <ul class="work">
+        <li>
+          <h3><a href="/work/docs-verification.html">Documentation that checks itself</a></h3>
+          <div>
+            <p>Thousands of pages of developer documentation, verified several times a day by agents that run the examples, with a person approving every change.</p>
+            <p class="tags">Chia Network. Claude Code, OpenAI Codex, and GitHub.</p>
+          </div>
+        </li>
+        <li>
+          <h3><a href="/work/agent-fleet.html">A governed agent fleet</a></h3>
+          <div>
+            <p>A control plane that lets AI coding agents build and maintain my personal apps while I approve every plan and every production deploy.</p>
+            <p class="tags">Personal projects, including Kitchen Sync, a household operating system of 11 apps.</p>
+          </div>
+        </li>
+        <li>
+          <h3><a href="/work/careerpilot.html">CareerPilot</a></h3>
+          <div>
+            <p>An AI career app that ranks more than 15,000 job postings and tailors resumes through a multi-step pipeline that refuses to invent experience.</p>
+            <p class="tags">Next.js, SQLite, and the Claude API, built with Claude Code.</p>
+          </div>
+        </li>
+        <li>
+          <h3><a href="/work/community.html">Community and launches</a></h3>
+          <div>
+            <p>Livestreams with Bram Cohen, a 300-person virtual venue, 200 NFC-linked hats for Chia Toronto 2025, and an OAuth sign-in launch I championed for 1.5 years.</p>
+            <p class="tags">Chia Network and SumSet Tech.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">About</h2>
+      <div class="prose">
+        <p>I joined Chia Network in July 2023 as an ecosystem support specialist. That September, I became the sole support agent and took on developer documentation, developer outreach, and the CHIP process. Since then, my role has grown through developer relations, publishing, and product marketing to product management.</p>
+        <p>From 2022 to early 2024, I was Chief Operations Officer at SumSet Tech, where I authored 2 open standards and won the company's anchor client. Earlier, I oversaw fiscal operations for a $5 billion budget at Charter Communications, where I saved over $1 million through vendor renegotiations. I have also run go-to-market and technical operations consulting since 2007.</p>
+        <p>I live in Colorado and work remotely.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Brandt Holmes</span>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/brandtholmes">LinkedIn</a></li>
+      <li><a href="https://github.com/brandtholmes">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
