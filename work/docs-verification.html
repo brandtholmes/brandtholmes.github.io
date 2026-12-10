@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Documentation that checks itself | Brandt Holmes</title>
-<meta name="description" content="How Brandt Holmes cut Chia Network's documentation review from about 2 weeks to a couple of hours with governed AI agents.">
+<meta name="description" content="How Brandt Holmes built governed AI agents that check Chia Network's developer documentation against the code it describes.">
+<link rel="canonical" href="https://brandtholmes.github.io/work/docs-verification.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brandt Holmes">
+<meta property="og:title" content="Documentation that checks itself | Brandt Holmes">
+<meta property="og:description" content="How Brandt Holmes built governed AI agents that check Chia Network's developer documentation against the code it describes.">
+<meta property="og:url" content="https://brandtholmes.github.io/work/docs-verification.html">
+<meta property="og:image" content="https://brandtholmes.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brandt Holmes: products and launches, developer docs and community, and AI agent systems.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/Literata-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/SchibstedGrotesk-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,7 +30,12 @@
 <header class="site-head">
   <div class="wrap">
     <a class="name" href="/">Brandt Holmes</a>
-    <nav aria-label="Site"><a href="/#work">Work</a><a href="/#evidence">Evidence</a><a href="/#about">About</a></nav>
+    <nav aria-label="Site">
+      <a href="/#evidence">Evidence</a>
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="https://www.linkedin.com/in/brandtholmes">Contact<span class="sr"> on LinkedIn</span></a>
+    </nav>
   </div>
 </header>
 
@@ -27,11 +43,10 @@
   <header class="case-head">
     <h1>Documentation that checks itself</h1>
     <p class="summary">Chia Network's developer documentation spans thousands of pages that describe code in dozens of repositories, and that code changes every release. I built a multi-agent system that keeps the docs and the code in step, with a person approving every change.</p>
-    <ul class="facts">
-      <li><b>About 2 weeks</b><span>review time before</span></li>
-      <li><b>A couple of hours</b><span>review time now</span></li>
+    <ul class="facts" role="list">
+      <li><b>A couple of hours</b><span>review time, down from about 2 weeks</span></li>
       <li><b>Dozens</b><span>drift errors caught</span></li>
-      <li><b>204</b><span>of my merged pull requests to the docs</span></li>
+      <li><b>230+</b><span>of my merged pull requests to the docs</span></li>
     </ul>
   </header>
 
@@ -48,10 +63,23 @@
       <li>publishes a daily overview of changes across repositories to a review dashboard</li>
       <li>proposes fixes as pull requests for a person to review</li>
     </ul>
+    <figure class="diff" aria-labelledby="diff-cap">
+      <div class="file">docs/cli/deploy.md</div>
+      <div class="lines">
+        <div class="ln ctx"><span class="m"> </span><span class="t">## Flags</span></div>
+        <div class="ln del"><span class="m" aria-hidden="true">−</span><span class="t"><span class="sr">Removed: </span>--force   Skip the confirmation prompt.</span></div>
+        <div class="ln add"><span class="m" aria-hidden="true">+</span><span class="t"><span class="sr">Added: </span>--yes     Skip the confirmation prompt.</span></div>
+      </div>
+      <ul class="checks" role="list">
+        <li>Command run against the current release</li>
+        <li>Merged after human review</li>
+      </ul>
+      <figcaption id="diff-cap">An illustration with a made-up tool: a flag was renamed in the code, the agent catches the stale docs, and a person approves the fix.</figcaption>
+    </figure>
     <p>I am now expanding it to support Chia's marketing team.</p>
 
     <h2>How it is governed</h2>
-    <p>An agent that can change public documentation needs firm limits. Each connection starts with these:</p>
+    <p>An agent that can change public documentation needs firm limits. Every connection is limited by these controls:</p>
     <ul>
       <li><strong>Scoped access.</strong> Connections use read-only tokens, service accounts, and IT/Security approval, depending on the system.</li>
       <li><strong>Human approval.</strong> Agents can commit to a branch but cannot update the main branch without a person approving the pull request.</li>
@@ -61,7 +89,7 @@
 
     <h2>Results</h2>
     <ul>
-      <li>Review time fell from about 2 weeks to a couple of hours.</li>
+      <li>A full review of the documentation against the code now takes a couple of hours.</li>
       <li>The system has caught dozens of errors where the documentation had drifted from the code.</li>
       <li>Long-standing documentation backlogs became possible to clear.</li>
     </ul>
@@ -75,16 +103,19 @@
     </ul>
 
     <nav class="next" aria-label="Case studies">
-      <a href="/">Back to home</a>
-      <a href="/work/agent-fleet.html">Next: A governed agent fleet</a>
+      <a href="/work/product-launches.html">Previous: Product and launches</a>
+      <a href="/work/community.html">Next: Community and developer relations</a>
     </nav>
   </div>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>Brandt Holmes</span>
-    <ul><li><a href="https://www.linkedin.com/in/brandtholmes">LinkedIn</a></li><li><a href="https://github.com/brandtholmes">GitHub</a></li></ul>
+    <div><span>Brandt Holmes</span><span>Last updated December 2026</span></div>
+    <ul role="list">
+      <li><a href="https://www.linkedin.com/in/brandtholmes">LinkedIn</a></li>
+      <li><a href="https://github.com/brandtholmes">GitHub</a></li>
+    </ul>
   </div>
 </footer>
 </body>

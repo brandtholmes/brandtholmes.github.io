@@ -4,73 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CareerPilot | Brandt Holmes</title>
-<meta name="description" content="CareerPilot: an AI career app that ranks job postings by fit and tailors resumes without inventing experience.">
+<meta name="description" content="CareerPilot now lives on the AI agent systems case study.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://brandtholmes.github.io/work/agent-fleet.html#careerpilot">
+<meta http-equiv="refresh" content="0; url=/work/agent-fleet.html#careerpilot">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/Literata-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/SchibstedGrotesk-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4f7f6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1a24" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
-  <div class="wrap">
-    <a class="name" href="/">Brandt Holmes</a>
-    <nav aria-label="Site"><a href="/#work">Work</a><a href="/#evidence">Evidence</a><a href="/#about">About</a></nav>
-  </div>
-</header>
-
 <main id="main" class="wrap">
-  <header class="case-head">
-    <h1>CareerPilot</h1>
-    <p class="summary">A local AI career app that finds job postings, scores how well the promising ones fit, and tailors a resume for each, without inventing experience. I direct it, and Claude Code agents build it.</p>
-    <ul class="facts">
-      <li><b>15,000+</b><span>postings ranked</span></li>
-      <li><b>2,750+</b><span>postings scored by AI for fit</span></li>
-      <li><b>10</b><span>job sources</span></li>
-    </ul>
-  </header>
-
   <div class="prose">
-    <h2>The problem</h2>
-    <p>Tailoring a resume well for every posting takes real time, and the fastest way to save that time is to let an AI rewrite it. That is also the fastest way to end up with a resume that claims things you never did.</p>
-
-    <h2>What it does</h2>
-    <ul>
-      <li><strong>Finds postings</strong> from company job boards on Greenhouse, Ashby, and Lever, and from public job APIs including USAJOBS, Remotive, and RemoteOK.</li>
-      <li><strong>Ranks every posting</strong> by keyword match, then uses Claude to score the promising ones against my profile, with deal-breakers such as salary floor and location capping the score.</li>
-      <li><strong>Tailors resumes</strong> through a multi-step pipeline: it proposes a strategy for me to approve, asks me questions to fill real gaps, and saves my answers as facts it can use again.</li>
-      <li><strong>Writes cover letters</strong> and runs mock interviews from the same profile.</li>
-      <li><strong>Keeps my voice.</strong> A voice guide derived from my own writing sets the register, the phrases I avoid, and house rules such as the Oxford comma.</li>
-    </ul>
-
-    <h2>How it stays honest</h2>
-    <ul>
-      <li>Every claim must trace back to my profile, my work history, or a fact I confirmed.</li>
-      <li>Fact guards restore my real employers, titles, and dates if a draft changes them, and they remove any role I never held.</li>
-      <li>Figures that do not appear in my source material are flagged for me to verify before I use the resume.</li>
-      <li>Job postings and other outside text are treated as data and never followed as instructions.</li>
-    </ul>
-
-    <h2>How it is built</h2>
-    <p>CareerPilot is a Next.js app with a SQLite database and the Claude API. It runs only on my own machine, with API keys in the macOS Keychain. Claude Code agents build it under the same plan approvals and gates described in <a href="/work/agent-fleet.html">A governed agent fleet</a>.</p>
-    <p class="note">The repository is private because the app holds personal data.</p>
-
-    <nav class="next" aria-label="Case studies">
-      <a href="/work/agent-fleet.html">Previous: A governed agent fleet</a>
-      <a href="/work/community.html">Next: Community and launches</a>
-    </nav>
+    <p>CareerPilot is now part of <a href="/work/agent-fleet.html#careerpilot">AI agent systems</a>.</p>
   </div>
 </main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <span>Brandt Holmes</span>
-    <ul><li><a href="https://www.linkedin.com/in/brandtholmes">LinkedIn</a></li><li><a href="https://github.com/brandtholmes">GitHub</a></li></ul>
-  </div>
-</footer>
 </body>
 </html>

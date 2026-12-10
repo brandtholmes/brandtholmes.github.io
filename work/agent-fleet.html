@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A governed agent fleet | Brandt Holmes</title>
-<meta name="description" content="How Brandt Holmes runs a fleet of Claude Code agents that build his apps, with human approval at every plan and production deploy.">
+<title>AI agent systems | Brandt Holmes</title>
+<meta name="description" content="How Brandt Holmes builds AI agent systems with human approval at every plan and production deploy, coaches colleagues on AI, and built CareerPilot.">
+<link rel="canonical" href="https://brandtholmes.github.io/work/agent-fleet.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brandt Holmes">
+<meta property="og:title" content="AI agent systems | Brandt Holmes">
+<meta property="og:description" content="How Brandt Holmes builds AI agent systems with human approval at every plan and production deploy, coaches colleagues on AI, and built CareerPilot.">
+<meta property="og:url" content="https://brandtholmes.github.io/work/agent-fleet.html">
+<meta property="og:image" content="https://brandtholmes.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brandt Holmes: products and launches, developer docs and community, and AI agent systems.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/Literata-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/SchibstedGrotesk-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,66 +30,90 @@
 <header class="site-head">
   <div class="wrap">
     <a class="name" href="/">Brandt Holmes</a>
-    <nav aria-label="Site"><a href="/#work">Work</a><a href="/#evidence">Evidence</a><a href="/#about">About</a></nav>
+    <nav aria-label="Site">
+      <a href="/#evidence">Evidence</a>
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="https://www.linkedin.com/in/brandtholmes">Contact<span class="sr"> on LinkedIn</span></a>
+    </nav>
   </div>
 </header>
 
 <main id="main" class="wrap">
   <header class="case-head">
-    <h1>A governed agent fleet</h1>
-    <p class="summary">I built a control plane that lets AI coding agents build and maintain the apps I work on outside of Chia, while I approve every plan and every production deploy.</p>
-    <ul class="facts">
+    <h1>AI agent systems</h1>
+    <p class="summary">I build AI agent systems with the controls a team needs to trust them, and I coach colleagues to use AI in their own work.</p>
+    <ul class="facts" role="list">
+      <li><b>9 steps</b><span>from request to production</span></li>
       <li><b>11 apps</b><span>in Kitchen Sync</span></li>
-      <li><b>About 930</b><span>Kitchen Sync commits since September 2026</span></li>
       <li><b>1 switch</b><span>pauses every agent</span></li>
     </ul>
   </header>
 
   <div class="prose">
-    <h2>The control plane</h2>
-    <p>The control plane is a private dashboard and command-line tool that sits between me and the agents. Agents use it to ask me questions, post plans, record their decisions, and request approval for production deploys. It accepts only passkey sign-in, and agents reach it through scoped, revocable tokens.</p>
+    <h2>AI enablement</h2>
+    <p>I coach Chia's marketing leadership on AI skills and automations; they now use AI to assist with pull request reviews and to build their own dashboards. At Chia, I also built the agents described in <a href="/work/docs-verification.html">Documentation that checks itself</a>.</p>
+
+    <h2>A governed agent fleet</h2>
+    <p>Outside of Chia, AI coding agents build and maintain my apps through a control plane I built: a private dashboard and command-line tool that sits between me and the agents. Agents use it to ask me questions, post plans, record their decisions, and request approval for production deploys. It accepts only passkey sign-in, and agents reach it through scoped, revocable tokens.</p>
 
     <h2>How a change ships</h2>
-    <p>Every change follows the same path. The steps marked Brandt always need me; the gate check needs me only when protected files change.</p>
-    <ol class="flow">
+    <p>Every change follows the same path. The steps marked (me) always need me; the gate check needs me only when protected files change.</p>
+    <ol class="flow" role="list">
       <li><div><b>Request or idea</b><br>I file it, or an agent finds it and proposes it.</div></li>
-      <li><div><b>Plan approval (Brandt)</b><br>The agent posts a plan with its size and risks. Nothing is built until I answer Go.</div></li>
+      <li><div><b>Plan approval (me)</b><br>The agent posts a plan with its size and risks. Nothing is built until I answer Go.</div></li>
       <li><div><b>Build on a branch</b><br>The agent writes the code and new tests in an isolated copy of the repository.</div></li>
       <li><div><b>Tests and build</b><br>Type checks, linting, tests, and a production build must pass.</div></li>
       <li><div><b>Independent review</b><br>A separate reviewer agent reads the change without the builder's conclusions.</div></li>
       <li><div><b>Gate check</b><br>If the change touched existing tests or other protected files, it stops and asks me before merging.</div></li>
       <li><div><b>Merge to the development environment</b><br>The agent merges its own work once every gate passes.</div></li>
-      <li><div><b>Acceptance testing (Brandt)</b><br>The agent posts a short checklist written so I can run it on my phone.</div></li>
-      <li><div><b>Production approval (Brandt)</b><br>I approve 1 exact commit. The approval is single-use and is consumed by the deploy.</div></li>
+      <li><div><b>Acceptance testing (me)</b><br>The agent posts a short checklist written so I can run it on my phone.</div></li>
+      <li><div><b>Production approval (me)</b><br>I approve 1 exact commit. The approval is single-use and is consumed by the deploy.</div></li>
     </ol>
     <p class="flow-note">A pause switch stops every agent at once, and spend caps stop new work when a budget is reached.</p>
 
     <h2>What it builds</h2>
     <p>The fleet builds and maintains several apps, including:</p>
     <ul>
-      <li><strong>Kitchen Sync</strong>, a self-hosted household operating system with 11 apps: calendar, mail, contacts, lists, notes, shopping, trips, watch, relationships, areas, and a wedding planner. It has per-member sharing and Google sync, and it has run in production since November 2026 with passkey sign-in, client-side encrypted off-site backups, and a written threat model.</li>
-      <li><strong><a href="/work/careerpilot.html">CareerPilot</a></strong>, an AI career app.</li>
+      <li><strong>Kitchen Sync</strong>, a self-hosted household operating system with 11 apps: calendar, mail, contacts, lists, notes, shopping, trips, watch, relationships, areas, and a wedding planner. It has per-member sharing and Google sync, and it has run in production since October 2026 with passkey sign-in, client-side encrypted off-site backups, and a written threat model.</li>
+      <li><strong><a href="#careerpilot">CareerPilot</a></strong>, an AI career app.</li>
       <li>A rental-property ledger, a field-service business app, and a sourced, nonpartisan ballot-guide generator.</li>
     </ul>
+
     <h2>The rules that do the most work</h2>
     <ul>
       <li>Agents cannot merge changes to existing tests without my approval.</li>
       <li>Nothing reaches production without a single-use approval tied to 1 commit.</li>
       <li>Every question an agent has reaches me in 1 place.</li>
     </ul>
-    <p class="note">These repositories are private. Similar limits govern the documentation agents described in <a href="/work/docs-verification.html">Documentation that checks itself</a>.</p>
+
+    <h2 id="careerpilot">CareerPilot</h2>
+    <p>CareerPilot is a local AI career app that finds job postings, scores how well they fit, and tailors a resume for each without inventing experience. It is a Next.js app with a SQLite database and the Claude API, it runs only on my own machine, and agents build it under the same gates as the rest of the fleet. Its guardrails:</p>
+    <ul>
+      <li>Every claim must trace back to my profile, my work history, or a fact I confirmed.</li>
+      <li>Fact guards restore my real employers, titles, and dates if a draft changes them, and they remove any role I never held.</li>
+      <li>Figures that do not appear in my source material are flagged for me to verify.</li>
+      <li>Job postings and other outside text are treated as data and never followed as instructions.</li>
+    </ul>
+
+    <h2>What transfers to a team</h2>
+    <p>The controls that govern my agents are the controls I would put in front of a team adopting coding agents: scoped tokens, plan approval before anything is built, independent review, single-use production approval, and a pause switch.</p>
+    <p class="note">These repositories are private.</p>
 
     <nav class="next" aria-label="Case studies">
-      <a href="/work/docs-verification.html">Previous: Documentation that checks itself</a>
-      <a href="/work/careerpilot.html">Next: CareerPilot</a>
+      <a href="/work/community.html">Previous: Community and developer relations</a>
+      <a href="/#work">Back to home</a>
     </nav>
   </div>
 </main>
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>Brandt Holmes</span>
-    <ul><li><a href="https://www.linkedin.com/in/brandtholmes">LinkedIn</a></li><li><a href="https://github.com/brandtholmes">GitHub</a></li></ul>
+    <div><span>Brandt Holmes</span><span>Last updated December 2026</span></div>
+    <ul role="list">
+      <li><a href="https://www.linkedin.com/in/brandtholmes">LinkedIn</a></li>
+      <li><a href="https://github.com/brandtholmes">GitHub</a></li>
+    </ul>
   </div>
 </footer>
 </body>
