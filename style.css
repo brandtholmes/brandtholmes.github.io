@@ -113,6 +113,7 @@ h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0
 .lane h3 a:focus-visible { outline: none; box-shadow: none; }
 .lane:has(h3 a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 6px; border-radius: 4px; box-shadow: 0 0 0 10px var(--focus); }
 .lane p { margin: 8px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+.lane .credit { margin-top: 6px; font-size: 0.8125rem; }
 
 /* Sections */
 main > section { padding: clamp(48px, 6vw, 80px) 0; border-top: 1px solid var(--line); }
@@ -270,5 +271,5 @@ a.frame:hover { border-color: var(--ink); }
 
 /* Tap targets: standalone links get a 44px-tall hit area */
 .proof .src { display: flex; align-items: center; min-height: 44px; margin-top: 0; }
-.body p > a:only-child, .body li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
+.body p.solo > a, .body li > a:only-child { display: inline-flex; align-items: center; min-height: 44px; }
 .body li:has(> a:only-child) { margin: 0; }
