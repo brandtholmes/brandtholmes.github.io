@@ -1,5 +1,5 @@
-/* Brandt Holmes portfolio. One typeface family (Atkinson Hyperlegible), navy ink, and a yellow
-   proof marker that only ever sits under a sourced figure. */
+/* Brandt Holmes portfolio. One typeface (Public Sans), navy ink, and a highlighter band
+   that only ever sits under a sourced figure. */
 :root {
   --paper: #f5f7fa;
   --ink: #14233a;
@@ -8,7 +8,6 @@
   --link: #0b5fa5;
   --link-hover: #083f6e;
   --marker: #ffd84a;
-  --marker-ink: #14233a;
   --plate: #ffffff;
   --button: #14233a;
   --button-ink: #f5f7fa;
@@ -17,7 +16,7 @@
   --add: #0b5fa5;
   --add-bg: #e7f0fa;
   --focus: #ffd84a;
-  --sans: "Atkinson Hyperlegible Next", "Helvetica Neue", Arial, sans-serif;
+  --sans: "Public Sans", "Helvetica Neue", Arial, sans-serif;
   --mono: "Atkinson Hyperlegible Mono", ui-monospace, Menlo, monospace;
   --measure: 66ch;
   --gutter: 40px;
@@ -33,6 +32,7 @@
     --link: #8cc4f5;
     --link-hover: #c2e0fa;
     --plate: #ffffff;
+    --marker: #7a6100;
     --button: #edf1f6;
     --button-ink: #0e1a2b;
     --remove: #f2a766;
@@ -53,6 +53,7 @@ body {
   font-size: 1.125rem;
   line-height: 1.6;
   font-variant-numeric: lining-nums;
+  font-feature-settings: "zero" 0;
 }
 img, svg { max-width: 100%; }
 
@@ -69,17 +70,19 @@ a:hover { color: var(--link-hover); text-decoration-thickness: 2px; }
 
 /* Type scale */
 h1, h2, h3 { color: var(--ink); margin: 0; }
-h1 { font-weight: 750; font-size: clamp(2.25rem, 4.4vw, 4.25rem); line-height: 1.04; letter-spacing: -0.025em; text-wrap: balance; }
+h1 { font-weight: 750; font-size: clamp(2.25rem, 4.4vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance; }
 h2 { font-weight: 700; font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.15; letter-spacing: -0.015em; }
 h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.01em; }
 
-/* The proof marker: a hand-cut highlighter band under a sourced figure */
+/* The proof marker: a highlighter band under the lower part of a sourced figure */
 .mark {
-  color: var(--marker-ink);
-  background: var(--marker);
-  padding: 0.02em 0.22em 0.04em;
-  margin: 0 -0.08em;
-  border-radius: 0.18em 0.42em 0.26em 0.5em / 0.5em 0.24em 0.44em 0.3em;
+  color: var(--ink);
+  background-image: linear-gradient(var(--marker), var(--marker));
+  background-repeat: no-repeat;
+  background-position: 0 92%;
+  background-size: 100% 0.42em;
+  padding: 0 0.12em;
+  margin: 0 -0.12em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -96,7 +99,7 @@ h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0
 
 /* Hero */
 .hero { padding-top: clamp(40px, 7vw, 88px); padding-bottom: clamp(32px, 4vw, 48px); }
-.hero h1 { max-width: 23ch; }
+.hero h1 { max-width: 27ch; }
 .hero .role { color: var(--muted); font-size: clamp(1.125rem, 1.6vw, 1.3125rem); line-height: 1.5; margin: 24px 0 0; max-width: 60ch; }
 
 /* Work: the 4 case studies as visual entry points */
@@ -124,12 +127,10 @@ main > section { padding: clamp(48px, 6vw, 80px) 0; border-top: 1px solid var(--
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .proof .mark { animation: sweep linear both; animation-timeline: view(); animation-range: entry 10% entry 90%; background-repeat: no-repeat; background-image: linear-gradient(var(--marker), var(--marker)); background-color: transparent; }
+    .proof .mark { animation: sweep linear both; animation-timeline: view(); animation-range: entry 10% entry 90%; }
     @keyframes sweep {
-      from { background-size: 0% 100%; color: var(--ink); }
-      55% { color: var(--ink); }
-      56% { color: var(--marker-ink); }
-      to { background-size: 100% 100%; color: var(--marker-ink); }
+      from { background-size: 0% 0.42em; }
+      to { background-size: 100% 0.42em; }
     }
   }
 }
