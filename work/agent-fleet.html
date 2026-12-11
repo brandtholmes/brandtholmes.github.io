@@ -131,8 +131,8 @@
           <li><div><b>Build on a branch</b><br>The agent writes the code and new tests in an isolated copy of the repository.</div></li>
           <li><div><b>Tests and build</b><br>Type checks, linting, tests, and a production build must pass.</div></li>
           <li><div><b>Independent review</b><br>A separate reviewer agent reads the change without the builder's conclusions.</div></li>
-          <li><div><b>Gate check</b><br>If the change touched existing tests or other protected files, it stops and asks me before merging.</div></li>
-          <li><div><b>Merge to the development environment</b><br>The agent merges its own work once every gate passes.</div></li>
+          <li><div><b>Gate check</b><br>If the change touches existing tests or other protected files, the agent stops and asks me before merging.</div></li>
+          <li><div><b>Merge to development</b><br>The agent merges its own work once every gate passes.</div></li>
           <li><div><b>Acceptance testing (me)</b><br>The agent posts a short checklist written so I can run it on my phone.</div></li>
           <li><div><b>Production approval (me)</b><br>I approve 1 exact commit. The approval works once and is used up by the deploy.</div></li>
         </ol>
@@ -161,7 +161,7 @@
         <p>CareerPilot is an AI career app that finds job postings, scores how well each fits, and tailors a resume for it without inventing experience. It runs only on my own machine and uses the Claude API, and the fleet builds it under the same process. Its guardrails show how I keep an AI system honest:</p>
         <ul>
           <li>Every claim must trace back to my profile, my work history, or a fact I confirmed.</li>
-          <li>If a draft changes my employers, titles, or dates, fact guards restore them, and they remove any role I never held.</li>
+          <li>If a draft changes my employers, titles, or dates, fact guards restore them and remove any role I never held.</li>
           <li>Figures that do not appear in my source material are flagged for me to verify.</li>
           <li>Job postings and other outside text are treated as data and never followed as instructions.</li>
         </ul>
@@ -174,7 +174,7 @@
       </div>
       <div class="body">
         <p>The controls that govern my agents are the ones I would put in front of a team adopting coding agents. The controls that do the most work are these: agents cannot change existing tests without approval, nothing reaches production without an approval tied to 1 commit, and every question an agent has reaches a person in 1 place. Add scoped access, independent review, and the pause switch, and a team can let agents do real work while staying in control of what ships.</p>
-        <p class="note">These repositories are private.</p>
+        <p class="note">The repositories for these apps are private.</p>
       </div>
     </section>
 

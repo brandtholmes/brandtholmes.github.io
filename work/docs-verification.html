@@ -41,7 +41,7 @@
   <header class="wrap case-head">
     <div>
       <h1>Documentation that keeps up with the code</h1>
-      <p class="summary">Chia's developer documentation describes code that changes with every release. I built a set of AI agents that check the docs against that code several times a day and propose fixes for a person to approve.</p>
+      <p class="summary">Chia's developer documentation describes code that changes with every release. I built a set of AI agents that check the documentation against that code several times a day and propose fixes for a person to approve.</p>
     </div>
     <figure class="fig tall">
       <a class="frame" href="https://docs.chia.net/reference-client/rpc-reference/full-node-rpc/"><img src="/img/docs-full-node-rpc-card.webp" width="680" height="850" alt="The Full Node RPC reference page on docs.chia.net: its introduction, notes on testing, and the first RPC entry."></a>
@@ -83,7 +83,7 @@
             <li>Command run against the current release</li>
             <li>Merged after human review</li>
           </ul>
-          <figcaption id="diff-cap">An illustration with a made-up tool: a flag was renamed in the code, and an agent catches the stale page.</figcaption>
+          <figcaption id="diff-cap">An illustration with a made-up tool: a flag is renamed in the code, and an agent catches the stale page.</figcaption>
         </figure>
       </div>
     </section>
@@ -97,7 +97,7 @@
         <ul>
           <li><strong>Scoped access.</strong> Each connection uses a read-only token, a service account, or access approved by IT and Security, depending on the system.</li>
           <li><strong>Human approval.</strong> Agents can commit to a branch, but only a person can approve a change to the main branch.</li>
-          <li><strong>A release check.</strong> If critical local files differ from the expected release, the agents stop until a person reviews the difference.</li>
+          <li><strong>Release check.</strong> If critical local files differ from the expected release, the agents stop until a person reviews the difference.</li>
           <li><strong>Sandboxed runs.</strong> Safeguards block malicious or unexpected code, and isolation contains anything that gets through.</li>
         </ul>
       </div>
@@ -108,7 +108,7 @@
         <h2 id="results">The outcome</h2>
       </div>
       <div class="body">
-        <p>The agents have caught dozens of places where the docs had drifted from the code. The time that manual review used to take now goes to new content and to long-standing backlogs. I am now extending the system to support Chia's marketing team.</p>
+        <p>The agents have caught dozens of places where the documentation had drifted from the code. The time that manual review used to take now goes to new content and to long-standing backlogs. I am now extending the system to support Chia's marketing team.</p>
       </div>
     </section>
 
@@ -117,7 +117,7 @@
         <h2 id="transfers">What transfers</h2>
       </div>
       <div class="body">
-        <p>Any team whose documentation describes a product that keeps changing has this problem. The method applies to any API or CLI: run what the docs say, compare the result with the page, and route each fix to a person. The limits above are the ones I would put in place for any team giving agents write access.</p>
+        <p>Any team whose documentation describes a product that keeps changing has this problem. The method applies to any API or CLI: run what the documentation says, compare the result with the page, and route each fix to a person. The limits above are the ones I would put in place for any team giving agents write access.</p>
       </div>
     </section>
 
