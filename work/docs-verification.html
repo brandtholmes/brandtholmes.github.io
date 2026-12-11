@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Documentation that checks itself | Brandt Holmes</title>
-<meta name="description" content="How Brandt Holmes built governed AI agents that check Chia Network's developer documentation against the code it describes.">
+<title>Documentation that keeps up with the code | Brandt Holmes</title>
+<meta name="description" content="How Brandt Holmes built AI agents that check Chia Network&#39;s developer documentation against the code, reducing a full review from about 2 weeks to a couple of hours.">
 <link rel="canonical" href="https://brandtholmes.github.io/work/docs-verification.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Brandt Holmes">
-<meta property="og:title" content="Documentation that checks itself | Brandt Holmes">
-<meta property="og:description" content="How Brandt Holmes built governed AI agents that check Chia Network's developer documentation against the code it describes.">
+<meta property="og:title" content="Documentation that keeps up with the code | Brandt Holmes">
+<meta property="og:description" content="How Brandt Holmes built AI agents that check Chia Network&#39;s developer documentation against the code, reducing a full review from about 2 weeks to a couple of hours.">
 <meta property="og:url" content="https://brandtholmes.github.io/work/docs-verification.html">
 <meta property="og:image" content="https://brandtholmes.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Brandt Holmes: I make complex technology usable: products, developer docs, launches, and AI agent systems.">
+<meta property="og:image:alt" content="Brandt Holmes: I build the systems that let a small team do a big team&#39;s work.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/PublicSans-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,8 +31,7 @@
     <a class="name" href="/">Brandt Holmes</a>
     <nav aria-label="Site">
       <a href="/#work">Work</a>
-      <a href="/#evidence">Evidence</a>
-      <a href="/#about">About</a>
+      <a href="/#career">Career</a>
       <a class="contact" href="https://www.linkedin.com/in/brandtholmes">Contact<span class="sr"> on LinkedIn</span></a>
     </nav>
   </div>
@@ -41,16 +40,16 @@
 <main id="main">
   <header class="wrap case-head">
     <div>
-      <h1>Documentation that checks itself</h1>
-      <p class="summary">Chia Network's developer documentation spans thousands of pages that describe code in dozens of repositories, and that code changes every release. I built a multi-agent system that keeps the docs and the code in step, with a person approving every change.</p>
+      <h1>Documentation that keeps up with the code</h1>
+      <p class="summary">Chia's developer documentation describes code that changes with every release. I built a set of AI agents that check the docs against that code several times a day and propose fixes for a person to approve.</p>
     </div>
     <figure class="fig tall">
       <a class="frame" href="https://docs.chia.net/reference-client/rpc-reference/full-node-rpc/"><img src="/img/docs-full-node-rpc-card.webp" width="680" height="850" alt="The Full Node RPC reference page on docs.chia.net: its introduction, notes on testing, and the first RPC entry."></a>
       <figcaption>The Full Node RPC reference on docs.chia.net, part of the documentation I maintain. Screenshot, December 2026.</figcaption>
     </figure>
     <ul class="facts" role="list">
-      <li><b class="mark">A couple of hours</b><span>review time, down from about 2 weeks</span></li>
-      <li><b class="mark">Dozens</b><span>drift errors caught</span></li>
+      <li><b class="mark">A couple of hours</b><span>for a full review of the docs against the code</span></li>
+      <li><b class="mark">Every fix</b><span>approved by a person before it merges</span></li>
       <li><b class="mark" data-gh="docs">230+</b><span>of my merged pull requests to the docs</span></li>
     </ul>
   </header>
@@ -59,11 +58,10 @@
     <section class="part" aria-labelledby="problem">
       <div class="side">
         <h2 id="problem">The problem</h2>
-        <p class="pull" aria-hidden="true">A page that was right last month can quietly become wrong.</p>
       </div>
       <div class="body">
-        <p>I maintain Chia's entire developer documentation site and its Chialisp site. They cover API and remote procedure call (RPC) references, command-line interface (CLI) commands, smart contract logic, and integration guides. Every release can change a parameter name, a default, or an output format, and a page that was right last month can quietly become wrong.</p>
-        <p>Reviewing the documentation against the code by hand took about 2 weeks. That left little time for new content or for clearing the documentation backlog.</p>
+        <p>I maintain Chia's developer documentation site and its Chialisp site: the remote procedure call (RPC) and command-line interface (CLI) references, the smart contract guides, and the integration guides. A release can rename a parameter, change a default, or alter an output format, so a page that was right last month can quietly become wrong.</p>
+        <p>Checking every page against the code by hand took about 2 weeks. That left little time for new content and let a backlog build up.</p>
       </div>
     </section>
 
@@ -72,13 +70,8 @@
         <h2 id="built">What I built</h2>
       </div>
       <div class="body">
-        <p>Using Claude Code and OpenAI Codex, I built a multi-agent system that runs several times a day across the documentation and the repositories it describes. It:</p>
-        <ul>
-          <li>runs code samples, CLI commands, and RPC examples in a sandbox and compares the actual output with what the docs say, rather than only comparing text against source code</li>
-          <li>audits RPC and CLI references, the status of Chia Improvement Proposals (CHIPs), and broken links</li>
-          <li>publishes a daily overview of changes across repositories to a review dashboard</li>
-          <li>proposes fixes as pull requests for a person to review</li>
-        </ul>
+        <p>Using Claude Code and OpenAI Codex, I built a set of agents that run across the documentation and the repositories it describes. The key decision was to test behavior, not text. Rather than comparing a page with the source code, the agents run its code samples, CLI commands, and RPC examples in a sandbox and compare the real output with what the page says.</p>
+        <p>The agents also audit the references, the status of each Chia Improvement Proposal (CHIP), and broken links. They post a daily summary of changes across the repositories and open a pull request for each fix they propose.</p>
         <figure class="diff" aria-labelledby="diff-cap">
           <div class="file">docs/cli/deploy.md</div>
           <div class="lines">
@@ -90,22 +83,21 @@
             <li>Command run against the current release</li>
             <li>Merged after human review</li>
           </ul>
-          <figcaption id="diff-cap">An illustration with a made-up tool: a flag was renamed in the code, the agent catches the stale docs, and a person approves the fix.</figcaption>
+          <figcaption id="diff-cap">An illustration with a made-up tool: a flag was renamed in the code, and an agent catches the stale page.</figcaption>
         </figure>
-        <p>I am now expanding it to support Chia's marketing team.</p>
       </div>
     </section>
 
     <section class="part" aria-labelledby="governed">
       <div class="side">
-        <h2 id="governed">How it is governed</h2>
+        <h2 id="governed">The limits I set</h2>
       </div>
       <div class="body">
-        <p>An agent that can change public documentation needs firm limits. Every connection is limited by these controls:</p>
+        <p>Agents that can change public documentation need firm limits, so I built 4 into the system from the start:</p>
         <ul>
-          <li><strong>Scoped access.</strong> Connections use read-only tokens, service accounts, and IT/Security approval, depending on the system.</li>
-          <li><strong>Human approval.</strong> Agents can commit to a branch but cannot update the main branch without a person approving the pull request.</li>
-          <li><strong>A release check.</strong> If critical local files differ from the set release version, operations stop until a person reviews the difference.</li>
+          <li><strong>Scoped access.</strong> Each connection uses a read-only token, a service account, or access approved by IT and Security, depending on the system.</li>
+          <li><strong>Human approval.</strong> Agents can commit to a branch, but only a person can approve a change to the main branch.</li>
+          <li><strong>A release check.</strong> If critical local files differ from the expected release, the agents stop until a person reviews the difference.</li>
           <li><strong>Sandboxed runs.</strong> Safeguards block malicious or unexpected code, and isolation contains anything that gets through.</li>
         </ul>
       </div>
@@ -113,15 +105,19 @@
 
     <section class="part" aria-labelledby="results">
       <div class="side">
-        <h2 id="results">Results</h2>
+        <h2 id="results">The outcome</h2>
       </div>
       <div class="body">
-        <ul>
-          <li>A full review of the documentation against the code now takes a couple of hours.</li>
-          <li>The system has caught dozens of errors where the documentation had drifted from the code.</li>
-          <li>Long-standing documentation backlogs became possible to clear.</li>
-        </ul>
-        <p class="note">The system and its code are internal to Chia Network, so this page describes the approach and results only. The documentation itself is public.</p>
+        <p>The agents have caught dozens of places where the docs had drifted from the code. The time that manual review used to take now goes to new content and to long-standing backlogs. I am now extending the system to support Chia's marketing team.</p>
+      </div>
+    </section>
+
+    <section class="part" aria-labelledby="transfers">
+      <div class="side">
+        <h2 id="transfers">What transfers</h2>
+      </div>
+      <div class="body">
+        <p>Any team whose documentation describes a product that keeps changing has this problem. The method applies to any API or CLI: run what the docs say, compare the result with the page, and route each fix to a person. The limits above are the ones I would put in place for any team giving agents write access.</p>
       </div>
     </section>
 
@@ -135,6 +131,7 @@
           <li><a href="https://chialisp.com">Chialisp documentation</a></li>
           <li><a href="https://github.com/Chia-Network/chia-docs/pulls?q=is%3Apr+author%3Abrandtholmes+is%3Amerged">My merged pull requests to the documentation</a></li>
         </ul>
+        <p class="note">The agents and their code are internal to Chia Network, so this page describes the approach and the outcome. The documentation itself is public.</p>
         <figure class="fig mid">
           <a class="frame" href="https://chialisp.com"><img src="/img/chialisp-intro.webp" width="860" height="656" loading="lazy" alt="The About Chialisp page on chialisp.com, with a runnable Chialisp code example."></a>
           <figcaption>The introduction on chialisp.com, which I also maintain. Screenshot, December 2026.</figcaption>
@@ -143,8 +140,8 @@
     </section>
 
     <nav class="next" aria-label="Case studies">
-      <a href="/work/product-launches.html">Previous: Product and launches</a>
-      <a href="/work/community.html">Next: Community and developer relations</a>
+      <a href="/work/product-launches.html">Previous: From business case to launch</a>
+      <a href="/work/community.html">Next: Developer support and community</a>
     </nav>
   </div>
 </main>
