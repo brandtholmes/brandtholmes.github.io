@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://brandtholmes.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Brandt Holmes: I build the systems that let a small team do a big team&#39;s work.">
+<meta property="og:image:alt" content="Brandt Holmes: I build the systems that help small teams do more.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/PublicSans-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -41,11 +41,11 @@
   <header class="wrap case-head">
     <div>
       <h1>AI agents a team can trust</h1>
-      <p class="summary">I help colleagues put AI to work, and I build agent systems with the controls a team needs before it lets agents touch real work.</p>
+      <p class="summary">I help colleagues put AI to work, and I build agent systems with the controls a team needs before it trusts agents with anything that matters.</p>
     </div>
     <figure class="fig tall">
       <span class="frame pad"><svg class="flowsvg" viewBox="0 0 320 418" role="img" aria-labelledby="flowcase-t" xmlns="http://www.w3.org/2000/svg">
-<title id="flowcase-t">How a change ships: 9 steps from request to production. Plan approval, acceptance testing, and production approval always need me; the gate check needs me only when protected files change.</title>
+<title id="flowcase-t">How a change ships: 9 steps from request to production. Plan approval, acceptance testing, and production approval always require my sign-off; the gate check requires it only when protected files change.</title>
 <line x1="24" y1="33.0" x2="24" y2="385.0" stroke="#14233a" stroke-width="2"/>
 <circle cx="24" cy="33.0" r="11" fill="#ffffff" stroke="#14233a" stroke-width="2"/>
 <text x="24" y="37.5" text-anchor="middle" font-size="13" font-weight="700" fill="#14233a">1</text>
@@ -106,7 +106,7 @@
         <h2 id="enablement">AI enablement at Chia</h2>
       </div>
       <div class="body">
-        <p>I coach Chia's marketing leadership on AI skills and automations. They now use AI to help review pull requests and to build their own dashboards. I also built the documentation agents described in <a href="/work/docs-verification.html">Documentation that keeps up with the code</a>, and I am extending them to the marketing team.</p>
+        <p>I coach Chia's marketing leadership on AI skills and automations, and they now use AI to help review pull requests and build their own dashboards. I also built the documentation agents described in <a href="/work/docs-verification.html">Documentation that keeps up with the code</a>, and I am extending them to the marketing team.</p>
       </div>
     </section>
 
@@ -115,7 +115,7 @@
         <h2 id="fleet">A governed agent fleet</h2>
       </div>
       <div class="body">
-        <p>Outside Chia, a fleet of AI coding agents, running on Claude Code and OpenAI Codex, builds and maintains my own apps. I wanted to give the agents real work without losing control of what ships, so I built a control plane that sits between me and them: a private dashboard and command-line tool where agents ask me questions, post plans, record their decisions, and request approval to deploy. It accepts only passkey sign-in, and agents reach it through scoped, revocable tokens.</p>
+        <p>Outside Chia, a fleet of AI coding agents running on Claude Code and OpenAI Codex builds and maintains my own apps. To hand them real work without losing control of what ships, I built a control plane that sits between me and them: a private dashboard and command-line tool where agents ask me questions, post plans, record their decisions, and request approval to deploy. Sign-in requires a passkey, and agents connect through scoped, revocable tokens.</p>
       </div>
     </section>
 
@@ -130,13 +130,13 @@
           <li><div><b>Plan approval (me)</b><br>The agent posts a plan with its size and risks. Nothing is built until I answer Go.</div></li>
           <li><div><b>Build on a branch</b><br>The agent writes the code and new tests in an isolated copy of the repository.</div></li>
           <li><div><b>Tests and build</b><br>Type checks, linting, tests, and a production build must pass.</div></li>
-          <li><div><b>Independent review</b><br>A separate reviewer agent reads the change without the builder's conclusions.</div></li>
+          <li><div><b>Independent review</b><br>A separate reviewer agent examines the change without seeing the builder's conclusions.</div></li>
           <li><div><b>Gate check</b><br>If the change touches existing tests or other protected files, the agent stops and asks me before merging.</div></li>
           <li><div><b>Merge to development</b><br>The agent merges its own work once every gate passes.</div></li>
-          <li><div><b>Acceptance testing (me)</b><br>The agent posts a short checklist written so I can run it on my phone.</div></li>
-          <li><div><b>Production approval (me)</b><br>I approve 1 exact commit. The approval works once and is used up by the deploy.</div></li>
+          <li><div><b>Acceptance testing (me)</b><br>The agent posts a short checklist I can work through on my phone.</div></li>
+          <li><div><b>Production approval (me)</b><br>I approve 1 specific commit. The approval is consumed by that deploy and cannot be reused.</div></li>
         </ol>
-        <p class="flow-note">Spending caps also stop new work when a budget is reached.</p>
+        <p class="flow-note">Spending caps also halt new work once a budget runs out.</p>
       </div>
     </section>
 
@@ -146,7 +146,7 @@
       </div>
       <div class="body">
         <ul>
-          <li><strong>Kitchen Sync</strong>, a self-hosted household operating system whose apps include a shared calendar, mail, lists, notes, and trip planning. It has per-member sharing, passkey sign-in, client-side encrypted off-site backups, and a written threat model.</li>
+          <li><strong>Kitchen Sync</strong>, a self-hosted household operating system with apps for a shared calendar, mail, lists, notes, and trip planning. It offers per-member sharing, passkey sign-in, client-side encrypted off-site backups, and a written threat model.</li>
           <li><strong>CareerPilot</strong>, described below.</li>
           <li>A rental-property ledger, a field-service business app, and a generator for sourced, nonpartisan ballot guides.</li>
         </ul>
@@ -158,7 +158,7 @@
         <h2 id="careerpilot">CareerPilot</h2>
       </div>
       <div class="body">
-        <p>CareerPilot is an AI career app that finds job postings, scores how well each fits, and tailors a resume for it without inventing experience. It runs only on my own machine and uses the Claude API, and the fleet builds it under the same process. Its guardrails show how I keep an AI system honest:</p>
+        <p>CareerPilot is an AI career app that finds job postings, scores how well each one fits, and tailors a resume to it without inventing experience. It runs only on my own machine and calls the Claude API, and the fleet builds it through the same process. Its guardrails show how I keep an AI system honest:</p>
         <ul>
           <li>Every claim must trace back to my profile, my work history, or a fact I confirmed.</li>
           <li>If a draft changes my employers, titles, or dates, fact guards restore them and remove any role I never held.</li>
@@ -173,7 +173,7 @@
         <h2 id="transfers">What transfers</h2>
       </div>
       <div class="body">
-        <p>The controls that govern my agents are the ones I would put in front of a team adopting coding agents. The controls that do the most work are these: agents cannot change existing tests without approval, nothing reaches production without an approval tied to 1 commit, and every question an agent has reaches a person in 1 place. Add scoped access, independent review, and the pause switch, and a team can let agents do real work while staying in control of what ships.</p>
+        <p>I would put the same controls in front of any team adopting coding agents. Most of the weight rests on 3 of them: agents cannot change existing tests without approval, nothing reaches production without an approval tied to a single commit, and every question an agent raises reaches a person in a single place. Add scoped access, independent review, and the pause switch, and a team can rely on agents for real work and still decide what ships.</p>
         <p class="note">The repositories for these apps are private.</p>
       </div>
     </section>
