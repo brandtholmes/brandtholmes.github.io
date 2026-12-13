@@ -73,17 +73,17 @@
         <p>Since November 2025, I have used Claude Code and OpenAI Codex to build and refine a set of agents that run across the documentation and the repositories it describes. The decision that mattered most was to test behavior rather than text. Instead of comparing a page with the source code, the agents run its code samples, CLI commands, and RPC examples in a sandbox and compare the actual output with what the page says.</p>
         <p>They also audit the references and the status of each Chia Improvement Proposal (CHIP), check for broken links, post a daily summary of changes across the repositories, and open a pull request for every fix they propose.</p>
         <figure class="diff" aria-labelledby="diff-cap">
-          <div class="file">docs/cli/deploy.md</div>
+          <div class="file">docs/cli/sync.md</div>
           <div class="lines">
             <div class="ln ctx"><span class="m"> </span><span class="t">## Flags</span></div>
-            <div class="ln del"><span class="m" aria-hidden="true">−</span><span class="t"><span class="sr">Removed: </span>--force   Skip the confirmation prompt.</span></div>
-            <div class="ln add"><span class="m" aria-hidden="true">+</span><span class="t"><span class="sr">Added: </span>--yes     Skip the confirmation prompt.</span></div>
+            <div class="ln del"><span class="m" aria-hidden="true">−</span><span class="t"><span class="sr">Removed: </span>--timeout   Default: 30 seconds.</span></div>
+            <div class="ln add"><span class="m" aria-hidden="true">+</span><span class="t"><span class="sr">Added: </span>--timeout   Default: 60 seconds.</span></div>
           </div>
           <ul class="checks" role="list">
             <li>Command run against the current release</li>
             <li>Merged after human review</li>
           </ul>
-          <figcaption id="diff-cap">An illustration using a fictional tool: the code renames a flag, and an agent catches the page that still shows the old name.</figcaption>
+          <figcaption id="diff-cap">An illustration using a fictional tool: the code changes a default, and an agent catches the page that still shows the old value.</figcaption>
         </figure>
       </div>
     </section>
