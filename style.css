@@ -266,3 +266,29 @@ a.frame:hover { border-color: var(--ink); }
 .hero .record { color: var(--muted); font-size: 1rem; line-height: 1.5; margin: 16px 0 0; max-width: 60ch; }
 .about .prose h3 { margin: 1.75em 0 0.5em; }
 .about h3.sub { margin-top: 2em; }
+
+/* Career: grouped employer and expandable roles */
+.employer { border-top: 1px solid var(--line); padding-top: 12px; }
+.employer-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin: 0; font-size: 1.0625rem; }
+.employer-head .when { color: var(--muted); font-size: 1rem; font-variant-numeric: tabular-nums; }
+.employer .arc { color: var(--muted); font-size: 1rem; line-height: 1.45; margin: 4px 0 8px; }
+.employer .roles { border-left: 2px solid var(--line); padding-left: 16px; margin: 0 0 12px 4px; }
+.employer .roles li:first-child { border-top: 0; }
+.timeline.roles li { display: block; padding: 0; }
+.roles summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; gap: 0 12px; padding: 12px 0; }
+.roles summary::-webkit-details-marker { display: none; }
+.roles summary::before { content: ""; grid-column: 1; grid-row: 1; width: 7px; height: 7px; margin-top: 7px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); }
+.roles details[open] > summary::before { transform: rotate(45deg); margin-top: 5px; }
+.roles summary b, .roles summary .org { grid-column: 2; }
+.roles summary .when { grid-column: 3; grid-row: 1 / span 2; }
+.roles summary:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.roles .more { padding: 0 0 14px 26px; font-size: 1rem; line-height: 1.5; }
+.roles .more p { margin: 0 0 6px; }
+.roles .more p:last-child { margin-bottom: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .roles summary::before { transition: transform 0.15s ease; }
+}
+@media (max-width: 640px) {
+  .roles summary { grid-template-columns: 14px minmax(0, 1fr); }
+  .roles summary .when { grid-column: 2; grid-row: auto; text-align: left; font-size: 0.9375rem; }
+}
