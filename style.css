@@ -265,3 +265,4 @@ a.frame:hover { border-color: var(--ink); }
 /* Content rewrite: public-record line and career subheads */
 .hero .record { color: var(--muted); font-size: 1rem; line-height: 1.5; margin: 16px 0 0; max-width: 60ch; }
 .about .prose h3 { margin: 1.75em 0 0.5em; }
+.about h3.sub { margin-top: 2em; }
