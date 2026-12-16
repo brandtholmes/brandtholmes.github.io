@@ -292,3 +292,5 @@ a.frame:hover { border-color: var(--ink); }
   .roles summary { grid-template-columns: 14px minmax(0, 1fr); }
   .roles summary .when { grid-column: 2; grid-row: auto; text-align: left; font-size: 0.9375rem; }
 }
+.roles .more ul { margin: 0 0 6px; padding-left: 1.1em; }
+.roles .more li { padding: 0 0 4px; border: 0; display: list-item; }
